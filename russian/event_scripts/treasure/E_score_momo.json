@@ -301,7 +301,7 @@
 		},
 		{
 			"character"			: ["VOICE_devil", "CHAR_devil_left", "MOOD_happy"],
-			"dialog"			: "Все эти шипастые лианы и циркулярные пилы-",
+			"dialog"			: "Все эти шипастые лозы и циркулярные пилы-",
 		},
 		{
 			"character"			: ["VOICE_momo", "CHAR_momo_right", "MOOD_confused"],
