@@ -992,6 +992,14 @@
 	"ans_type_maybe1"	: "Что-то типа [VAL1]",
 	"ans_type_maybe2"	: "Что-то вроде [VAL1]",
 	"ans_maybe_gem"		: "Может, [VAL1]",
+
+	"ans_green_color"	: "Зелёные",
+	"ans_red_color"		: "Красные",
+	"ans_yellow_color"	: "Жёлтые",
+	"ans_blue_color"	: "Синие",
+	"ans_orange_color"	: "Оранжевые",
+	"ans_purple_color"	: "Фиолетовые",
+	"ans_radiant_color"	: "Лучезарные",
 	
 	"ans_gift_power"	: "Дар Силы",
 	"ans_gift_bonus"	: "Бонусный Дар",
